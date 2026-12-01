@@ -28,7 +28,7 @@ Both pages open from this repository alone, no data needed:
 
 ## Authors and licence
 
-Part one by mathmarquez, part two by Tamer.
+Part one by [Mathmarquez](https://github.com/Mathmarquez), part two by Tamer.
 
 The code is under the MIT licence (see `LICENSE`). The licence covers the code only: the market data behind the results belongs to its vendors, and the strategy ideas come from the books cited above.
 
