@@ -1,0 +1,16 @@
+# Look of the app (streamlit_plot/app.py). The colours of the sections are in streamlit_plot/ui.py
+[theme]
+base = "dark"
+primaryColor = "#ffd84a"
+backgroundColor = "#0a0a0a"
+secondaryBackgroundColor = "#1b1b1b"
+textColor = "#f7f4ea"
+borderColor = "#3a3a36"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap, sans-serif"
+baseRadius = "0.25rem"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

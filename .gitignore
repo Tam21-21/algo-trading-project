@@ -1,0 +1,27 @@
+# keys and other unnescessary stuff
+.env
+.venv
+
+# Python caches
+__pycache__/
+.pytest_cache/
+
+# docs for now
+/docs
+
+# all data 
+/data
+
+#junk files
+/junk
+/reports
+
+# my local data page
+/streamlit_plot/data.py
+
+# not part of the project on GitHub
+/options_pricing
+/CLAUDE.md
+
+# not used by the project
+/scripts/part_two/trend.py
